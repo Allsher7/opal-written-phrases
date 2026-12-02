@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="author" content="Rahimov Alisher">
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
+<title>OPAL: Written phrases — oʻzbekcha tarjima · Rahimov Alisher · AWA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#f2f5fb;--card:#ffffff;--ink:#0d1a44;--soft:#34446f;--mute:#5d6c97;
+--rule:#e1e7f4;--rule2:#cdd6ec;
+--navy:#041a73;--navy2:#031052;--blue:#1553e8;--tint:#e7eeff;--tint2:#f5f8ff;
+--gold:#f2c85b;--goldbg:#fff3cf;
+--h-ink:#ffffff;--h-soft:#d3ddff;--h-mute:#9db0ec;--h-card:rgba(255,255,255,.07);--h-line:rgba(255,255,255,.16);
+--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+--serif:"Fraunces",Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:150px;overflow-x:clip;color-scheme:light}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.5 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+
+/* ---- Yuqori panel ---- */
+.bar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.9);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{font:600 15px var(--sans);margin-right:auto;white-space:nowrap}
+.s{position:relative;flex:1 1 300px;max-width:400px}
+.s input{width:100%;padding:8px 12px 8px 34px;border:1px solid var(--rule2);border-radius:12px;background:#fff;font:14px var(--sans);color:var(--ink);outline:none}
+.s input:focus{border-color:var(--blue);box-shadow:0 0 0 3px var(--tint)}
+.s:before{content:"";position:absolute;left:12px;top:50%;width:10px;height:10px;border:2px solid var(--mute);border-radius:50%;transform:translateY(-65%)}
+.s:after{content:"";position:absolute;left:23px;top:58%;width:6px;height:2px;background:var(--mute);transform:rotate(45deg)}
+.count{font-size:13px;color:var(--soft);white-space:nowrap}.count b{color:var(--blue);font-weight:600}
+.btn{padding:8px 15px;border:0;border-radius:12px;background:var(--navy);color:#fff;font:600 13px var(--sans);cursor:pointer}
+.btn:hover{background:var(--blue)}
+
+/* ---- Sarlavha (hero) ---- */
+.hero{position:relative;isolation:isolate;padding:64px 0 52px;color:var(--h-ink)}
+.hero::before{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:radial-gradient(900px 420px at 82% -15%,rgba(21,83,232,.75),rgba(21,83,232,0) 65%),linear-gradient(165deg,#051d80 0%,#031052 100%)}
+.hero::after{content:"";position:absolute;z-index:-1;right:6px;top:34px;width:min(330px,34vw);aspect-ratio:1.12;background:rgba(255,255,255,.07);clip-path:polygon(evenodd,50% 0,100% 100%,0 100%,50% 0,50% 30%,78% 86%,22% 86%,50% 30%);pointer-events:none}
+.eyebrow{display:flex;align-items:center;gap:12px;font:500 14px var(--sans);color:var(--h-mute)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--gold);border-radius:2px}
+h1{font:600 clamp(34px,5vw,56px)/1.06 var(--serif);margin:16px 0 14px;letter-spacing:-.018em;color:var(--h-ink);max-width:16em}
+.sub{font:400 19px/1.55 var(--sans);color:var(--h-soft);margin:0 0 22px;max-width:62ch}
+.intro{display:grid;grid-template-columns:1fr 1fr;max-width:980px;margin:0 0 24px}
+.intro p{margin:0;font-size:14.5px;line-height:1.65;color:var(--h-mute);padding-right:32px}
+.intro p.uz{color:var(--h-soft);padding:0 0 0 32px;border-left:1px solid var(--h-line)}
+.stats{display:flex;gap:12px;flex-wrap:wrap}
+.stat{background:var(--h-card);border:1px solid var(--h-line);border-radius:14px;padding:10px 18px}
+.stat b{display:block;font:600 26px/1.15 var(--serif);color:var(--h-ink)}
+.stat span{font-size:12.5px;color:var(--h-mute)}
+.copyn{margin:4px 0 26px;max-width:860px;background:var(--h-card);border:1px solid var(--h-line);border-left:3px solid var(--gold);border-radius:12px;padding:14px 18px;break-inside:avoid}
+.copyn b{display:block;font:600 14px var(--sans);color:#f6d98a;margin-bottom:5px}
+.copyn p{margin:0;font:400 14.5px/1.65 var(--sans);color:var(--h-soft)}
+
+/* ---- Bo'limlar ---- */
+.level{padding-top:48px}
+.lh{display:flex;align-items:baseline;gap:8px 14px;flex-wrap:wrap;margin:0 0 16px}
+.lh h2{font:600 clamp(36px,5vw,50px)/1 var(--serif);margin:0;color:var(--navy);letter-spacing:-.02em}
+.gh{display:flex;align-items:baseline;gap:4px 14px;flex-wrap:wrap;flex:1;min-width:0}
+.gh h2{font:600 clamp(21px,2.6vw,26px)/1.25 var(--sans);letter-spacing:-.005em;color:var(--navy)}
+.gh .en{font:500 14px var(--sans);color:var(--mute)}
+.cnt{font-size:13px;font-weight:500;color:var(--blue);background:var(--tint);padding:3px 12px;border-radius:999px;white-space:nowrap}
+.gh+.cnt{margin-left:auto}
+.cols{column-width:460px;column-gap:56px;column-rule:1px solid var(--rule);background:var(--card);border:1px solid var(--rule);border-radius:22px;padding:10px 30px 20px;box-shadow:0 18px 40px -30px rgba(13,26,68,.35)}
+
+/* ---- Yozuvlar ---- */
+.e{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:8px 4px 8px 10px;box-shadow:inset 0 -1px 0 var(--rule);break-inside:avoid}
+.e:hover{background:var(--tint2)}
+.w{color:var(--ink)}
+.w b{font-weight:600;font-size:1.06em;letter-spacing:.003em}
+.w i{display:none;font-style:italic;font-size:.84em;color:var(--mute);margin-left:4px}
+.t{color:var(--soft);line-height:1.45}
+.w,.t{overflow-wrap:anywhere}
+.empty{display:none;text-align:center;color:var(--mute);padding:60px 0}
+footer{margin-top:64px;border-top:1px solid var(--rule2);padding:28px 0 44px;font-size:12.5px;color:var(--mute)}
+footer p{margin:3px 0}
+footer .who{font:600 13.5px var(--sans);color:var(--ink)}
+footer details{margin-top:14px;max-width:860px;background:#fff;border:1px solid var(--rule);border-radius:14px;padding:12px 18px}
+footer summary{cursor:pointer;color:var(--blue);font-weight:600;font-size:13px}
+footer details p{line-height:1.65;margin-top:8px}
+
+/* ---- Brend ---- */
+.brand.awa{display:flex;align-items:center;gap:10px;white-space:nowrap}
+.brand.awa .awa-i{display:block;flex:none;width:34px;height:34px;border-radius:10px}
+.brand.awa span{font:600 14.5px/1.2 var(--sans);color:var(--navy)}
+.brand.awa small{display:block;font:500 11px var(--sans);color:var(--mute);letter-spacing:.02em}
+.awa-foot{display:block;width:200px;max-width:60%;height:auto;margin:0 0 14px;border-radius:14px}
+
+/* ---- Oʻzini sinash: belgilash va yashirish ---- */
+.k{appearance:none;-webkit-appearance:none;position:relative;width:24px;height:24px;padding:0;margin:0;border:1.5px solid var(--rule2);border-radius:50%;background:#fff;cursor:pointer;align-self:center;transition:background .15s,border-color .15s}
+.k:after{content:"";position:absolute;left:50%;top:46%;width:5px;height:10px;border:solid #c3cde6;border-width:0 2px 2px 0;transform:translate(-50%,-58%) rotate(45deg)}
+.k:hover{border-color:var(--blue)}.k:hover:after{border-color:var(--blue)}
+.k[aria-pressed=true]{background:var(--blue);border-color:var(--blue)}.k[aria-pressed=true]:after{border-color:#fff}
+.e.mk{background:linear-gradient(90deg,var(--goldbg),rgba(255,243,207,.3));box-shadow:inset 3px 0 0 var(--gold),inset 0 -1px 0 var(--rule)}
+.bar .tools{padding-top:0}
+.tg{padding:6px 13px;border:1px solid var(--rule2);border-radius:999px;background:#fff;color:var(--navy);font:600 12.5px var(--sans);cursor:pointer}
+.tg:hover{border-color:var(--blue)}
+.tg.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.tg.ghost{border-style:dashed;color:var(--mute)}
+.tg b{font-weight:700}
+.tools .hint{margin-left:auto;color:var(--mute);font-size:12px}
+body.hide-en .e,body.hide-tr .e{cursor:pointer}
+body.hide-en .e:not(.pk) .w b{background:#dfe6f6;color:transparent;border-radius:4px;user-select:none;-webkit-user-select:none}
+body.hide-tr .e:not(.pk) .t{justify-self:start;background:#dfe6f6;color:transparent;border-radius:4px;padding:0 4px;user-select:none;-webkit-user-select:none}
+
+/* ---- Qidiruv panelini yashirish (lupa) ---- */
+html.bar-anim{overflow-anchor:none}
+.bar{overflow:hidden;transition:height .45s cubic-bezier(.65,0,.35,1),border-color .35s}
+.bar>*{transition:transform .45s cubic-bezier(.65,0,.35,1),opacity .3s ease .08s,visibility 0s}
+html.bar-off .bar{height:0;border-bottom-width:0}
+html.bar-off .bar>*{transform:translateY(-26px);opacity:0;visibility:hidden;transition:transform .45s cubic-bezier(.65,0,.35,1),opacity .22s ease,visibility 0s .45s}
+html.bar-off{scroll-padding-top:24px}
+.barx{position:fixed;top:12px;right:max(14px,calc((100vw - 1120px)/2 - 54px));z-index:30;width:40px;height:40px;display:grid;place-items:center;padding:0;margin:0;border:1px solid var(--rule2);border-radius:12px;background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:var(--navy);cursor:pointer;box-shadow:0 2px 10px rgba(13,26,68,.14);transition:background .2s,color .2s,border-color .2s,transform .15s,box-shadow .2s}
+.barx svg{width:20px;height:20px;display:block}
+.barx:hover{border-color:var(--blue);box-shadow:0 3px 14px rgba(13,26,68,.2)}
+.barx:active{transform:scale(.93)}
+.barx[aria-expanded=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* ---- Moslashuvchanlik ---- */
+@media(max-width:1260px){.bar .wrap{padding-right:64px}}
+@media(max-width:900px){.hero::after{opacity:.55;width:200px}}
+@media(max-width:700px){
+.wrap{padding:0 16px}
+.hero{padding:40px 0 36px}.hero::after{display:none}
+.sub{font-size:17px}
+.intro{grid-template-columns:1fr;gap:14px}
+.intro p{padding-right:0}
+.intro p.uz{padding:14px 0 0;border-left:0;border-top:1px solid var(--h-line)}
+.s{flex:1 1 100%;max-width:none;order:3}
+.count{display:none}
+.bar .wrap{gap:8px;padding-top:8px;padding-bottom:8px}
+.bar .tools{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:10px}.bar .tools::-webkit-scrollbar{display:none}
+.tg{flex:none;white-space:nowrap}
+
+.brand{flex:1}
+.tools .hint{display:none}
+.barx{top:8px;right:8px;width:38px;height:38px}
+.level{padding-top:36px}
+.cols{padding:6px 16px 14px;border-radius:18px}
+.e{grid-template-columns:1fr;gap:2px;position:relative;padding:8px 36px 8px 8px}
+.k{position:absolute;right:4px;top:10px;width:26px;height:26px}
+}
+@media(prefers-reduced-motion:reduce){.bar,.bar>*,.barx{transition:none!important}}
+
+/* ---- Chop etish / PDF ---- */
+@media print{
+@page{size:A4;margin:13mm 12mm}
+:root{--h-ink:#041a73;--h-soft:#34446f;--h-mute:#5d6c97;--h-card:#f5f8ff;--h-line:#cdd6ec}
+html{font-size:9pt}
+body{background:#fff;font-size:8.6pt;line-height:1.3;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.bar .s,.bar .count,.btn,.tools,.k,.barx,.empty{display:none!important}
+.bar{position:static;background:none;border:0;-webkit-backdrop-filter:none;backdrop-filter:none}.bar .wrap{padding:0 0 6px}
+.wrap{max-width:none;padding:0}
+.hero{padding:0 0 6px}.hero::before,.hero::after{display:none}
+.eyebrow{font-size:8pt}.eyebrow::before{width:16px}
+h1{font-size:20pt;margin:4px 0;max-width:none}
+.sub{font-size:10pt;margin-bottom:6px;max-width:none}
+.intro{margin-bottom:6px;max-width:none}.intro p{font-size:7.6pt;line-height:1.35;padding-right:14px}.intro p.uz{padding-left:14px}
+.stat{padding:3px 10px;border-radius:8px}.stat b{font-size:12pt}.stat span{font-size:7.5pt}
+.copyn{margin:0 0 8px;padding:6px 10px;border-radius:6px;max-width:none}
+.copyn b{font-size:7.5pt;margin-bottom:2px;color:#041a73}
+.copyn p{font-size:8pt;line-height:1.4}
+.level{padding-top:10px}
+.lh{break-after:avoid;margin-bottom:6px}.lh h2{font-size:15pt}.gh h2{font-size:11.5pt}.gh .en{font-size:7.5pt}.cnt{font-size:8pt;padding:1px 8px}
+.cols{column-count:2;column-width:auto;column-gap:9mm;background:none;border:0;border-radius:0;padding:0;box-shadow:none}
+.e{padding:2.2px 1px;gap:8px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.e.mk{background:none;box-shadow:inset 0 -1px 0 var(--rule)}
+.w i{font-size:7.6pt}
+footer{margin-top:10px;padding:8px 0 0;font-size:7pt}
+footer details{display:block;border:0;padding:0;background:none}footer summary{display:none}
+.awa-foot{width:110px;margin-bottom:6px}
+.brand.awa .awa-i{width:24px;height:24px}
+}
+</style>
+<script>try{if(localStorage.getItem('awa_bar_off')==='1')document.documentElement.classList.add('bar-off')}catch(e){}</script>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+<div class="brand awa" title="AWA — Alisher’s Word Academy"><img class="awa-i" src="data:image/webp;base64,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" width="34" height="34" alt="AWA logotipi"><span>Rahimov Alisher<small>AWA · Alisher’s Word Academy</small></span></div>
+<label class="s"><input id="q" type="search" placeholder="Qidirish: inglizcha ibora yoki oʻzbekcha tarjima…" autocomplete="off"></label>
+<div class="count">Koʻrsatilmoqda: <b id="shown">375</b> / <span id="tot">375</span></div>
+<button class="btn" onclick="window.print()">Chop etish / PDF</button>
+</div>
+<div class="wrap tools">
+<button class="tg" id="hEn" type="button" aria-pressed="false">Inglizchani yashirish</button>
+<button class="tg" id="hTr" type="button" aria-pressed="false">Tarjimani yashirish</button>
+<button class="tg" id="onlyMk" type="button" aria-pressed="false">Faqat belgilanganlar · <b id="mkc">0</b></button>
+<button class="tg ghost" id="clrMk" type="button">Belgilarni tozalash</button>
+<span class="hint">Yashirilgan qatorni bosib vaqtincha ochish mumkin · ✓ — esdan chiqqan</span>
+</div></div>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">Oxford University Press · Rahimov Alisher tarjimasi</div>
+<h1>The Oxford Phrasal Academic Lexicon™</h1>
+<p class="sub">OPAL: Written phrases — oʻzbekcha tarjima</p>
+<div class="intro"><p>The Oxford Phrasal Academic Lexicon (OPAL) is a set of four word lists that together provide an essential guide to the most important words and phrases to know in the field of English for Academic Purposes (EAP). This list gives around 370 important phrases for academic writing, grouped into 15 functional areas.</p><p class="uz">Oxford Phrasal Academic Lexicon (OPAL) — toʻrtta lugʻat roʻyxatidan iborat toʻplam boʻlib, akademik maqsadlar uchun ingliz tili (EAP) sohasida bilish kerak boʻlgan eng muhim soʻz va iboralar boʻyicha asosiy qoʻllanma vazifasini bajaradi. Ushbu roʻyxatda akademik yozuv uchun muhim boʻlgan taxminan 370 ta ibora berilgan; ular 15 ta vazifaviy guruhga boʻlingan.</p></div>
+<aside class="copyn" role="note" aria-label="Mualliflik va ilm odobi"><b>Mualliflik va ilm odobi</b><p>Ushbu oʻzbekcha tarjimalar muallifi — Rahimov Alisher (AWA — Alisher’s Word Academy). Materialni soxtalashtirish, oʻzgartirib yoki ruxsatsiz nusxalash va tarqatish mumkin emas. Ilmni halol yoʻl bilan olish va muallifning haqiga rioya qilish — ham dunyoviy qoidaning, ham islomiy odobning talabidir.</p></aside>
+<div class="stats"><div class="stat"><b>375</b><span>jami ibora</span></div><div class="stat"><b>15</b><span>vazifaviy guruh</span></div><div class="stat"><b id="shown2">375</b><span>koʻrsatilmoqda</span></div></div>
+</section>
+<section class="level" id="group-1" data-s="1"><header class="lh"><div class="gh"><h2>1. Mavzularni va gʻoyalar oʻrtasidagi bogʻliqlikni koʻrsatish</h2><span class="en">Specifying topics and relations between ideas</span></div><span class="cnt">37 ta</span></header><div class="cols">
+<div class="e" data-s="1" data-l="i"><div class="w"><b>in terms of</b></div><div class="t">…jihatidan</div></div>
+<div class="e" data-s="1" data-l="i"><div class="w"><b>in relation to</b></div><div class="t">…ga nisbatan</div></div>
+<div class="e" data-s="1" data-l="i"><div class="w"><b>in/within the context of</b></div><div class="t">…kontekstida</div></div>
+<div class="e" data-s="1" data-l="w"><div class="w"><b>with respect to</b></div><div class="t">…ga nisbatan</div></div>
+<div class="e" data-s="1" data-l="w"><div class="w"><b>with regard to</b></div><div class="t">…ga kelsak</div></div>
+<div class="e" data-s="1" data-l="r"><div class="w"><b>related to</b></div><div class="t">bilan bogʻliq</div></div>
+<div class="e" data-s="1" data-l="r"><div class="w"><b>relating to</b></div><div class="t">…ga oid</div></div>
+<div class="e" data-s="1" data-l="t"><div class="w"><b>the relationship between</b></div><div class="t">oʻrtasidagi munosabat, bogʻliqlik</div></div>
+<div class="e" data-s="1" data-l="a"><div class="w"><b>as to</b></div><div class="t">…ga kelsak</div></div>
+<div class="e" data-s="1" data-l="c"><div class="w"><b>concerned with</b></div><div class="t">…bilan shugʻullanadigan</div></div>
+<div class="e" data-s="1" data-l="l"><div class="w"><b>linked to</b></div><div class="t">bilan bogʻlangan</div></div>
+<div class="e" data-s="1" data-l="r"><div class="w"><b>relevant to</b></div><div class="t">ga taalluqli, ga aloqador</div></div>
+<div class="e" data-s="1" data-l="i"><div class="w"><b>in accordance with</b></div><div class="t">ga muvofiq, ga binoan</div></div>
+<div class="e" data-s="1" data-l="i"><div class="w"><b>in respect of</b></div><div class="t">…borasida</div></div>
+<div class="e" data-s="1" data-l="f"><div class="w"><b>from the point of view of</b></div><div class="t">…nuqtayi nazaridan</div></div>
+<div class="e" data-s="1" data-l="f"><div class="w"><b>from the perspective of</b></div><div class="t">…nuqtayi nazaridan</div></div>
+<div class="e" data-s="1" data-l="f"><div class="w"><b>focus on</b></div><div class="t">…ga eʼtibor qaratmoq</div></div>
+<div class="e" data-s="1" data-l="i"><div class="w"><b>in particular</b></div><div class="t">ayniqsa</div></div>
+<div class="e" data-s="1" data-l="i"><div class="w"><b>in question</b></div><div class="t">gap ketayotgan</div></div>
+<div class="e" data-s="1" data-l="a"><div class="w"><b>as part of</b></div><div class="t">…ning qismi sifatida</div></div>
+<div class="e" data-s="1" data-l="t"><div class="w"><b>the question of (whether or not)</b></div><div class="t">(…yoki yoʻqligi) masalasi</div></div>
+<div class="e" data-s="1" data-l="t"><div class="w"><b>the concept of</b></div><div class="t">tushunchasi</div></div>
+<div class="e" data-s="1" data-l="t"><div class="w"><b>the idea of</b></div><div class="t">gʻoyasi</div></div>
+<div class="e" data-s="1" data-l="t"><div class="w"><b>the notion of</b></div><div class="t">…tasavvuri</div></div>
+<div class="e" data-s="1" data-l="t"><div class="w"><b>the problem of</b></div><div class="t">muammosi</div></div>
+<div class="e" data-s="1" data-l="t"><div class="w"><b>the issue of</b></div><div class="t">masalasi</div></div>
+<div class="e" data-s="1" data-l="t"><div class="w"><b>the idea that</b></div><div class="t">…degan gʻoya</div></div>
+<div class="e" data-s="1" data-l="i"><div class="w"><b>in the field of</b></div><div class="t">sohasida</div></div>
+<div class="e" data-s="1" data-l="i"><div class="w"><b>in the area of</b></div><div class="t">…sohasida</div></div>
+<div class="e" data-s="1" data-l="i"><div class="w"><b>in the study of</b></div><div class="t">…ni oʻrganishda</div></div>
+<div class="e" data-s="1" data-l="o"><div class="w"><b>our understanding of</b></div><div class="t">…ni tushunishimiz</div></div>
+<div class="e" data-s="1" data-l="a"><div class="w"><b>an understanding of</b></div><div class="t">…ni tushunish</div></div>
+<div class="e" data-s="1" data-l="a"><div class="w"><b>a better understanding of</b></div><div class="t">…ni yaxshiroq tushunish</div></div>
+<div class="e" data-s="1" data-l="t"><div class="w"><b>the assumption that</b></div><div class="t">…degan faraz</div></div>
+<div class="e" data-s="1" data-l="t"><div class="w"><b>the aim/purpose of this study/chapter/article</b></div><div class="t">ushbu tadqiqot/bob/maqolaning maqsadi</div></div>
+<div class="e" data-s="1" data-l="b"><div class="w"><b>beyond the scope of (this book/article/chapter)</b></div><div class="t">(ushbu kitob/maqola/bob) doirasidan tashqari</div></div>
+<div class="e" data-s="1" data-l="w"><div class="w"><b>will be discussed in more detail</b></div><div class="t">batafsilroq muhokama qilinadi</div></div>
+</div></section>
+<section class="level" id="group-2" data-s="2"><header class="lh"><div class="gh"><h2>2. Biror narsaga eʼtibor qaratish</h2><span class="en">Drawing attention to something or focusing on it</span></div><span class="cnt">31 ta</span></header><div class="cols">
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it is important (to)</b></div><div class="t">(…) muhim</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it should be noted that</b></div><div class="t">shuni taʼkidlash kerakki</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it is important to note that</b></div><div class="t">shuni qayd etish muhimki</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it is interesting to note that</b></div><div class="t">shunisi qiziqki</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it is worth noting that</b></div><div class="t">shuni aytib oʻtish joizki</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it is important to remember that</b></div><div class="t">shuni yodda tutish muhimki</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it is important to realize that</b></div><div class="t">shuni anglash muhimki</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it is important to understand</b></div><div class="t">tushunish muhim</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it is important to recognize/be aware of/bear in mind</b></div><div class="t">eʼtirof etish/xabardor boʻlish/yodda tutish muhim</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>in the case of</b></div><div class="t">…holatida</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>in this case</b></div><div class="t">bu holda</div></div>
+<div class="e" data-s="2" data-l="t"><div class="w"><b>the importance of</b></div><div class="t">ning ahamiyati</div></div>
+<div class="e" data-s="2" data-l="o"><div class="w"><b>(one of) the most important</b></div><div class="t">eng muhim (…laridan biri)</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it is not surprising that</b></div><div class="t">…ajablanarli emas</div></div>
+<div class="e" data-s="2" data-l="t"><div class="w"><b>the need for/to</b></div><div class="t">…ga ehtiyoj</div></div>
+<div class="e" data-s="2" data-l="t"><div class="w"><b>there is a need for/to</b></div><div class="t">ga ehtiyoj bor</div></div>
+<div class="e" data-s="2" data-l="t"><div class="w"><b>the significance of</b></div><div class="t">…ning ahamiyati</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it is necessary to</b></div><div class="t">…zarur</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it is useful to</b></div><div class="t">…foydali</div></div>
+<div class="e" data-s="2" data-l="t"><div class="w"><b>(to) take into account</b></div><div class="t">hisobga olmoq</div></div>
+<div class="e" data-s="2" data-l="t"><div class="w"><b>(to/should/need to) be taken into account</b></div><div class="t">hisobga olinishi (kerak)</div></div>
+<div class="e" data-s="2" data-l="t"><div class="w"><b>to take account of</b></div><div class="t">hisobga olmoq</div></div>
+<div class="e" data-s="2" data-l="t"><div class="w"><b>to be aware of</b></div><div class="t">xabardor boʻlmoq</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>it is difficult to</b></div><div class="t">…qiyin</div></div>
+<div class="e" data-s="2" data-l="t"><div class="w"><b>the purposes of</b></div><div class="t">ning maqsadlari</div></div>
+<div class="e" data-s="2" data-l="t"><div class="w"><b>the benefits of</b></div><div class="t">ning foydalari</div></div>
+<div class="e" data-s="2" data-l="t"><div class="w"><b>(to) note that</b></div><div class="t">…ni qayd etmoq</div></div>
+<div class="e" data-s="2" data-l="a"><div class="w"><b>an important role in</b></div><div class="t">…da muhim rol</div></div>
+<div class="e" data-s="2" data-l="a"><div class="w"><b>at the heart of</b></div><div class="t">…ning markazida</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>if and only if</b></div><div class="t">agar va faqat agar</div></div>
+<div class="e" data-s="2" data-l="i"><div class="w"><b>in fact</b></div><div class="t">aslida</div></div>
+</div></section>
+<section class="level" id="group-3" data-s="3"><header class="lh"><div class="gh"><h2>3. Ehtiyotkor ifoda va ishonch darajasi</h2><span class="en">Hedging and expressing degrees of certainty</span></div><span class="cnt">38 ta</span></header><div class="cols">
+<div class="e" data-s="3" data-l="i"><div class="w"><b>it may be</b></div><div class="t">boʻlishi mumkin</div></div>
+<div class="e" data-s="3" data-l="a"><div class="w"><b>appears to be</b></div><div class="t">boʻlib koʻrinadi</div></div>
+<div class="e" data-s="3" data-l="d"><div class="w"><b>does not appear to be</b></div><div class="t">boʻlib koʻrinmaydi</div></div>
+<div class="e" data-s="3" data-l="s"><div class="w"><b>seems to be</b></div><div class="t">boʻlib tuyuladi</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>it could/can be argued that</b></div><div class="t">…deb bahslashish mumkin</div></div>
+<div class="e" data-s="3" data-l="a"><div class="w"><b>argue(s) that</b></div><div class="t">…deb taʼkidlaydi</div></div>
+<div class="e" data-s="3" data-l="h"><div class="w"><b>held that</b></div><div class="t">…deb hisoblagan</div></div>
+<div class="e" data-s="3" data-l="c"><div class="w"><b>claim that</b></div><div class="t">…degan daʼvo</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>it is (not) possible to/that</b></div><div class="t">…mumkin (emas)</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>it is impossible to</b></div><div class="t">…imkonsiz</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>it may be possible to</b></div><div class="t">…ehtimol mumkindir</div></div>
+<div class="e" data-s="3" data-l="t"><div class="w"><b>the possibility of</b></div><div class="t">ning imkoniyati</div></div>
+<div class="e" data-s="3" data-l="t"><div class="w"><b>the probability of</b></div><div class="t">ning ehtimoli</div></div>
+<div class="e" data-s="3" data-l="t"><div class="w"><b>the likelihood of</b></div><div class="t">ning ehtimoli</div></div>
+<div class="e" data-s="3" data-l="t"><div class="w"><b>the potential for</b></div><div class="t">uchun salohiyat</div></div>
+<div class="e" data-s="3" data-l="h"><div class="w"><b>has/have the potential to</b></div><div class="t">…salohiyatiga ega</div></div>
+<div class="e" data-s="3" data-l="b"><div class="w"><b>based on the assumption that</b></div><div class="t">…degan farazga asoslangan</div></div>
+<div class="e" data-s="3" data-l="t"><div class="w"><b>the view that</b></div><div class="t">…degan qarash</div></div>
+<div class="e" data-s="3" data-l="c"><div class="w"><b>considered to be</b></div><div class="t">…deb hisoblanadi</div></div>
+<div class="e" data-s="3" data-l="t"><div class="w"><b>to suggest that</b></div><div class="t">…ekaniga ishora qilmoq</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>it is clear that</b></div><div class="t">…aniq</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>it is not clear</b></div><div class="t">aniq emas</div></div>
+<div class="e" data-s="3" data-l="t"><div class="w"><b>(this) is not to say/suggest that</b></div><div class="t">bu …degani emas</div></div>
+<div class="e" data-s="3" data-l="t"><div class="w"><b>there is no reason to</b></div><div class="t">…uchun asos yoʻq</div></div>
+<div class="e" data-s="3" data-l="t"><div class="w"><b>there is no doubt that</b></div><div class="t">…shubhasiz</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>it is difficult to see (how)</b></div><div class="t">(qanday)…ni koʻrish qiyin</div></div>
+<div class="e" data-s="3" data-l="a"><div class="w"><b>as a whole</b></div><div class="t">yaxlit holda</div></div>
+<div class="e" data-s="3" data-l="a"><div class="w"><b>assume that</b></div><div class="t">…deb faraz qilmoq</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>it is reasonable to assume that</b></div><div class="t">…deb faraz qilish oqilona</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>it is fair to say that</b></div><div class="t">…desak adolatdan boʻladi</div></div>
+<div class="e" data-s="3" data-l="m"><div class="w"><b>more or less</b></div><div class="t">taxminan</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>in general</b></div><div class="t">umuman</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>is/are likely to be</b></div><div class="t">…boʻlishi ehtimoli yuqori</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>is/are/were more likely to (be)</b></div><div class="t">…ehtimoli koʻproq</div></div>
+<div class="e" data-s="3" data-l="a"><div class="w"><b>(are) less likely to</b></div><div class="t">…ehtimoli kamroq</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>is/are likely to</b></div><div class="t">…ehtimoli yuqori</div></div>
+<div class="e" data-s="3" data-l="i"><div class="w"><b>it is likely that</b></div><div class="t">…ehtimoli yuqori</div></div>
+<div class="e" data-s="3" data-l="b"><div class="w"><b>be expected to</b></div><div class="t">…kutilmoqda</div></div>
+</div></section>
+<section class="level" id="group-4" data-s="4"><header class="lh"><div class="gh"><h2>4. Izohlash va taʼriflash</h2><span class="en">Explaining and defining</span></div><span class="cnt">20 ta</span></header><div class="cols">
+<div class="e" data-s="4" data-l="i"><div class="w"><b>in other words</b></div><div class="t">boshqacha qilib aytganda</div></div>
+<div class="e" data-s="4" data-l="i"><div class="w"><b>(is) (often) referred to as</b></div><div class="t">(koʻpincha) …deb ataladi</div></div>
+<div class="e" data-s="4" data-l="r"><div class="w"><b>refer(s) to</b></div><div class="t">ga ishora qiladi, nazarda tutadi</div></div>
+<div class="e" data-s="4" data-l="t"><div class="w"><b>this means that</b></div><div class="t">bu shuni anglatadiki</div></div>
+<div class="e" data-s="4" data-l="t"><div class="w"><b>this does not mean that</b></div><div class="t">bu …degani emas</div></div>
+<div class="e" data-s="4" data-l="i"><div class="w"><b>in the sense that/of</b></div><div class="t">…maʼnosida</div></div>
+<div class="e" data-s="4" data-l="i"><div class="w"><b>in this way</b></div><div class="t">shu tarzda</div></div>
+<div class="e" data-s="4" data-l="i"><div class="w"><b>in such a way (that)</b></div><div class="t">shunday tarzda (ki)</div></div>
+<div class="e" data-s="4" data-l="i"><div class="w"><b>in a way that</b></div><div class="t">…tarzda</div></div>
+<div class="e" data-s="4" data-l="a"><div class="w"><b>(as) a way of</b></div><div class="t">usuli (sifatida)</div></div>
+<div class="e" data-s="4" data-l="b"><div class="w"><b>(be) regarded as</b></div><div class="t">…deb qaralmoq</div></div>
+<div class="e" data-s="4" data-l="c"><div class="w"><b>(can) be thought of as</b></div><div class="t">…deb qarash mumkin</div></div>
+<div class="e" data-s="4" data-l="t"><div class="w"><b>the definition of</b></div><div class="t">ning taʼrifi</div></div>
+<div class="e" data-s="4" data-l="i"><div class="w"><b>is defined as</b></div><div class="t">…deb taʼriflanadi</div></div>
+<div class="e" data-s="4" data-l="t"><div class="w"><b>to account for</b></div><div class="t">sababini tushuntirmoq</div></div>
+<div class="e" data-s="4" data-l="r"><div class="w"><b>reasons for</b></div><div class="t">…sabablari</div></div>
+<div class="e" data-s="4" data-l="t"><div class="w"><b>the reason for this is that</b></div><div class="t">buning sababi shundaki</div></div>
+<div class="e" data-s="4" data-l="i"><div class="w"><b>it is for this reason that</b></div><div class="t">aynan shu sababli</div></div>
+<div class="e" data-s="4" data-l="f"><div class="w"><b>for a number of reasons</b></div><div class="t">bir qancha sabablarga koʻra</div></div>
+<div class="e" data-s="4" data-l="c"><div class="w"><b>can be described/explained in terms of</b></div><div class="t">…jihatidan taʼriflash/tushuntirish mumkin</div></div>
+</div></section>
+<section class="level" id="group-5" data-s="5"><header class="lh"><div class="gh"><h2>5. Misol keltirish va dalil koʻrsatish</h2><span class="en">Giving examples or presenting evidence</span></div><span class="cnt">49 ta</span></header><div class="cols">
+<div class="e" data-s="5" data-l="s"><div class="w"><b>such as</b></div><div class="t">…kabi</div></div>
+<div class="e" data-s="5" data-l="f"><div class="w"><b>for example</b></div><div class="t">masalan</div></div>
+<div class="e" data-s="5" data-l="f"><div class="w"><b>for instance</b></div><div class="t">masalan</div></div>
+<div class="e" data-s="5" data-l="a"><div class="w"><b>as in</b></div><div class="t">…dagi kabi</div></div>
+<div class="e" data-s="5" data-l="a"><div class="w"><b>as shown in</b></div><div class="t">…da koʻrsatilganidek</div></div>
+<div class="e" data-s="5" data-l="a"><div class="w"><b>according to</b></div><div class="t">…ga koʻra</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>is/are shown in</b></div><div class="t">…da koʻrsatilgan</div></div>
+<div class="e" data-s="5" data-l="c"><div class="w"><b>can be seen (as/in)</b></div><div class="t">koʻrish mumkin (…sifatida/…da)</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>it can be seen that</b></div><div class="t">koʻrinib turibdiki</div></div>
+<div class="e" data-s="5" data-l="a"><div class="w"><b>as we have seen</b></div><div class="t">koʻrganimizdek</div></div>
+<div class="e" data-s="5" data-l="a"><div class="w"><b>as we shall see</b></div><div class="t">keyinroq koʻramizki</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>it is easy to see that</b></div><div class="t">…ekanini koʻrish oson</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>(is) an example of</b></div><div class="t">…ga misol</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>is a good example of</b></div><div class="t">…ga yaxshi misol</div></div>
+<div class="e" data-s="5" data-l="s"><div class="w"><b>show(s) that</b></div><div class="t">…ekanini koʻrsatadi</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>indicate(s) that</b></div><div class="t">…ekanini bildiradi</div></div>
+<div class="e" data-s="5" data-l="h"><div class="w"><b>has/have been shown to (be)</b></div><div class="t">…ekani koʻrsatilgan</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>it can be shown that</b></div><div class="t">…ekanini koʻrsatish mumkin</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>it has been shown that</b></div><div class="t">…ekani koʻrsatilgan</div></div>
+<div class="e" data-s="5" data-l="h"><div class="w"><b>have shown that</b></div><div class="t">…ekanini koʻrsatgan</div></div>
+<div class="e" data-s="5" data-l="e"><div class="w"><b>evidence of/that/for</b></div><div class="t">…ning dalili</div></div>
+<div class="e" data-s="5" data-l="d"><div class="w"><b>data on</b></div><div class="t">…boʻyicha maʼlumotlar</div></div>
+<div class="e" data-s="5" data-l="r"><div class="w"><b>research on</b></div><div class="t">…boʻyicha tadqiqot</div></div>
+<div class="e" data-s="5" data-l="s"><div class="w"><b>support for</b></div><div class="t">…ni qoʻllab-quvvatlash, dalil</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>it has been suggested that</b></div><div class="t">…deb taxmin qilingan</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>it has been argued that</b></div><div class="t">…deb taʼkidlangan</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>in some cases</b></div><div class="t">baʼzi hollarda</div></div>
+<div class="e" data-s="5" data-l="b"><div class="w"><b>(by/from) the fact that</b></div><div class="t">…degan faktga koʻra</div></div>
+<div class="e" data-s="5" data-l="a"><div class="w"><b>are based on</b></div><div class="t">…ga asoslangan</div></div>
+<div class="e" data-s="5" data-l="b"><div class="w"><b>basis for</b></div><div class="t">…uchun asos</div></div>
+<div class="e" data-s="5" data-l="c"><div class="w"><b>can be found in</b></div><div class="t">…da topish mumkin</div></div>
+<div class="e" data-s="5" data-l="w"><div class="w"><b>(was/have been) found to be</b></div><div class="t">…ekani aniqlangan</div></div>
+<div class="e" data-s="5" data-l="f"><div class="w"><b>found that</b></div><div class="t">…ekanini aniqlagan</div></div>
+<div class="e" data-s="5" data-l="o"><div class="w"><b>observed in</b></div><div class="t">…da kuzatilgan</div></div>
+<div class="e" data-s="5" data-l="t"><div class="w"><b>tend to</b></div><div class="t">…ga moyil boʻlmoq</div></div>
+<div class="e" data-s="5" data-l="c"><div class="w"><b>characterized by</b></div><div class="t">…bilan xarakterlanadi</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>in the light of</b></div><div class="t">…ni hisobga olib</div></div>
+<div class="e" data-s="5" data-l="a"><div class="w"><b>as in the case of</b></div><div class="t">…holatidagi kabi</div></div>
+<div class="e" data-s="5" data-l="t"><div class="w"><b>this is (not) the case</b></div><div class="t">bu shunday (emas)</div></div>
+<div class="e" data-s="5" data-l="s"><div class="w"><b>see also</b></div><div class="t">shuningdek qarang</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>in the form of</b></div><div class="t">…shaklida</div></div>
+<div class="e" data-s="5" data-l="a"><div class="w"><b>(as) a form of</b></div><div class="t">…ning bir shakli (sifatida)</div></div>
+<div class="e" data-s="5" data-l="d"><div class="w"><b>different types of</b></div><div class="t">turli xil …lar</div></div>
+<div class="e" data-s="5" data-l="a"><div class="w"><b>a/the type of</b></div><div class="t">…turi</div></div>
+<div class="e" data-s="5" data-l="a"><div class="w"><b>a kind of</b></div><div class="t">…ning bir turi</div></div>
+<div class="e" data-s="5" data-l="k"><div class="w"><b>kinds of</b></div><div class="t">…turlari</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>in a number of ways</b></div><div class="t">bir necha jihatdan</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>in a variety of ways</b></div><div class="t">turli yoʻllar bilan</div></div>
+<div class="e" data-s="5" data-l="i"><div class="w"><b>in so far as</b></div><div class="t">…darajada</div></div>
+</div></section>
+<section class="level" id="group-6" data-s="6"><header class="lh"><div class="gh"><h2>6. Maqsad, sabab va oqibatni bildirish</h2><span class="en">Expressing aims, causes and effects</span></div><span class="cnt">59 ta</span></header><div class="cols">
+<div class="e" data-s="6" data-l="i"><div class="w"><b>in order to</b></div><div class="t">…uchun</div></div>
+<div class="e" data-s="6" data-l="s"><div class="w"><b>so that</b></div><div class="t">toki</div></div>
+<div class="e" data-s="6" data-l="b"><div class="w"><b>(be/is) due to</b></div><div class="t">…tufayli</div></div>
+<div class="e" data-s="6" data-l="m"><div class="w"><b>may be due to</b></div><div class="t">…sababli boʻlishi mumkin</div></div>
+<div class="e" data-s="6" data-l="b"><div class="w"><b>(be) due to the fact that</b></div><div class="t">…ekanligi sababli</div></div>
+<div class="e" data-s="6" data-l="a"><div class="w"><b>as a result (of)</b></div><div class="t">natijada, …natijasida</div></div>
+<div class="e" data-s="6" data-l="i"><div class="w"><b>is a/the result of</b></div><div class="t">…ning natijasi</div></div>
+<div class="e" data-s="6" data-l="r"><div class="w"><b>result(s) in</b></div><div class="t">…ga olib keladi</div></div>
+<div class="e" data-s="6" data-l="b"><div class="w"><b>because of</b></div><div class="t">…sababli</div></div>
+<div class="e" data-s="6" data-l="c"><div class="w"><b>caused by</b></div><div class="t">…tufayli yuzaga kelgan</div></div>
+<div class="e" data-s="6" data-l="t"><div class="w"><b>the cause(s) of</b></div><div class="t">…ning sababi(lari)</div></div>
+<div class="e" data-s="6" data-l="t"><div class="w"><b>the effect(s) of</b></div><div class="t">…ning taʼsiri</div></div>
+<div class="e" data-s="6" data-l="t"><div class="w"><b>the/an effect(s) on</b></div><div class="t">…ga taʼsir</div></div>
+<div class="e" data-s="6" data-l="t"><div class="w"><b>the impact of</b></div><div class="t">…ning taʼsiri</div></div>
+<div class="e" data-s="6" data-l="a"><div class="w"><b>an impact on</b></div><div class="t">…ga taʼsir</div></div>
+<div class="e" data-s="6" data-l="s"><div class="w"><b>subject to</b></div><div class="t">…ga tobe</div></div>
+<div class="e" data-s="6" data-l="d"><div class="w"><b>depend(s) on</b></div><div class="t">…ga bogʻliq</div></div>
+<div class="e" data-s="6" data-l="d"><div class="w"><b>dependent on</b></div><div class="t">…ga bogʻliq</div></div>
+<div class="e" data-s="6" data-l="d"><div class="w"><b>determined by</b></div><div class="t">…bilan belgilanadi</div></div>
+<div class="e" data-s="6" data-l="i"><div class="w"><b>in response to</b></div><div class="t">…ga javoban</div></div>
+<div class="e" data-s="6" data-l="t"><div class="w"><b>the way(s) in which</b></div><div class="t">…usul(lar)i</div></div>
+<div class="e" data-s="6" data-l="t"><div class="w"><b>the manner in which</b></div><div class="t">…tarzi</div></div>
+<div class="e" data-s="6" data-l="i"><div class="w"><b>is based on</b></div><div class="t">…ga asoslanadi</div></div>
+<div class="e" data-s="6" data-l="o"><div class="w"><b>on the basis of/that</b></div><div class="t">…asosida</div></div>
+<div class="e" data-s="6" data-l="i"><div class="w"><b>(is/are/be) associated with</b></div><div class="t">…bilan bogʻliq</div></div>
+<div class="e" data-s="6" data-l="a"><div class="w"><b>association between</b></div><div class="t">…oʻrtasidagi bogʻliqlik</div></div>
+<div class="e" data-s="6" data-l="i"><div class="w"><b>involved in</b></div><div class="t">…da ishtirok etgan, qamrab olingan</div></div>
+<div class="e" data-s="6" data-l="r"><div class="w"><b>responsible for</b></div><div class="t">…uchun javobgar</div></div>
+<div class="e" data-s="6" data-l="t"><div class="w"><b>to ensure that</b></div><div class="t">…ni taʼminlamoq</div></div>
+<div class="e" data-s="6" data-l="t"><div class="w"><b>tend(s) to be</b></div><div class="t">…boʻlishga moyil</div></div>
+<div class="e" data-s="6" data-l="g"><div class="w"><b>give rise to</b></div><div class="t">…ni keltirib chiqarmoq</div></div>
+<div class="e" data-s="6" data-l="b"><div class="w"><b>by means of</b></div><div class="t">…yordamida</div></div>
+<div class="e" data-s="6" data-l="l"><div class="w"><b>lead(s) to</b></div><div class="t">…ga olib boradi</div></div>
+<div class="e" data-s="6" data-l="c"><div class="w"><b>can/may lead to</b></div><div class="t">…ga olib kelishi mumkin</div></div>
+<div class="e" data-s="6" data-l="s"><div class="w"><b>so as to</b></div><div class="t">…uchun</div></div>
+<div class="e" data-s="6" data-l="s"><div class="w"><b>such that</b></div><div class="t">shunday ki</div></div>
+<div class="e" data-s="6" data-l="a"><div class="w"><b>a change in</b></div><div class="t">…dagi oʻzgarish</div></div>
+<div class="e" data-s="6" data-l="i"><div class="w"><b>is consistent with</b></div><div class="t">…ga mos keladi</div></div>
+<div class="e" data-s="6" data-l="a"><div class="w"><b>(as) a consequence of</b></div><div class="t">…ning oqibati (sifatida)</div></div>
+<div class="e" data-s="6" data-l="t"><div class="w"><b>the consequences of</b></div><div class="t">…ning oqibatlari</div></div>
+<div class="e" data-s="6" data-l="a"><div class="w"><b>(as) a means of</b></div><div class="t">…vositasi (sifatida)</div></div>
+<div class="e" data-s="6" data-l="t"><div class="w"><b>the influence of</b></div><div class="t">…ning taʼsiri</div></div>
+<div class="e" data-s="6" data-l="i"><div class="w"><b>is related to</b></div><div class="t">…bilan bogʻliq</div></div>
+<div class="e" data-s="6" data-l="a"><div class="w"><b>(as) a source of</b></div><div class="t">…manbai (sifatida)</div></div>
+<div class="e" data-s="6" data-l="d"><div class="w"><b>derived from</b></div><div class="t">…dan kelib chiqqan</div></div>
+<div class="e" data-s="6" data-l="c"><div class="w"><b>can be used to</b></div><div class="t">…uchun ishlatilishi mumkin</div></div>
+<div class="e" data-s="6" data-l="c"><div class="w"><b>can be applied to</b></div><div class="t">…ga qoʻllanishi mumkin</div></div>
+<div class="e" data-s="6" data-l="o"><div class="w"><b>on the part of</b></div><div class="t">…tomonidan</div></div>
+<div class="e" data-s="6" data-l="a"><div class="w"><b>at the expense of</b></div><div class="t">…hisobiga</div></div>
+<div class="e" data-s="6" data-l="f"><div class="w"><b>for the purpose(s) of</b></div><div class="t">…maqsadida</div></div>
+<div class="e" data-s="6" data-l="p"><div class="w"><b>play a role in</b></div><div class="t">…da rol oʻynamoq</div></div>
+<div class="e" data-s="6" data-l="p"><div class="w"><b>play(s) an important role (in)</b></div><div class="t">(…da) muhim rol oʻynaydi</div></div>
+<div class="e" data-s="6" data-l="a"><div class="w"><b>an important role to play in</b></div><div class="t">…da oʻynaydigan muhim roli</div></div>
+<div class="e" data-s="6" data-l="p"><div class="w"><b>play a key role in</b></div><div class="t">…da asosiy rol oʻynamoq</div></div>
+<div class="e" data-s="6" data-l="a"><div class="w"><b>an integral part of</b></div><div class="t">…ning ajralmas qismi</div></div>
+<div class="e" data-s="6" data-l="l"><div class="w"><b>lies at the heart of</b></div><div class="t">…ning asosini tashkil etadi</div></div>
+<div class="e" data-s="6" data-l="i"><div class="w"><b>in the event of</b></div><div class="t">…yuz bergan taqdirda</div></div>
+<div class="e" data-s="6" data-l="h"><div class="w"><b>have a significant impact on</b></div><div class="t">…ga sezilarli taʼsir koʻrsatmoq</div></div>
+<div class="e" data-s="6" data-l="i"><div class="w"><b>is the most common cause of</b></div><div class="t">…ning eng keng tarqalgan sababi</div></div>
+</div></section>
+<section class="level" id="group-7" data-s="7"><header class="lh"><div class="gh"><h2>7. Qarama-qarshi qoʻyish</h2><span class="en">Making contrasts</span></div><span class="cnt">19 ta</span></header><div class="cols">
+<div class="e" data-s="7" data-l="r"><div class="w"><b>rather than</b></div><div class="t">…oʻrniga</div></div>
+<div class="e" data-s="7" data-l="a"><div class="w"><b>as opposed to</b></div><div class="t">…dan farqli oʻlaroq</div></div>
+<div class="e" data-s="7" data-l="i"><div class="w"><b>in contrast to</b></div><div class="t">…ga qarama-qarshi ravishda</div></div>
+<div class="e" data-s="7" data-l="i"><div class="w"><b>in contrast</b></div><div class="t">aksincha</div></div>
+<div class="e" data-s="7" data-l="o"><div class="w"><b>on the other hand</b></div><div class="t">boshqa tomondan</div></div>
+<div class="e" data-s="7" data-l="o"><div class="w"><b>on the one hand</b></div><div class="t">bir tomondan</div></div>
+<div class="e" data-s="7" data-l="t"><div class="w"><b>the difference between</b></div><div class="t">…oʻrtasidagi farq</div></div>
+<div class="e" data-s="7" data-l="d"><div class="w"><b>difference(s) in</b></div><div class="t">…dagi farq(lar)</div></div>
+<div class="e" data-s="7" data-l="a"><div class="w"><b>a number of different</b></div><div class="t">bir qancha turli</div></div>
+<div class="e" data-s="7" data-l="d"><div class="w"><b>different from</b></div><div class="t">…dan farq qiladigan</div></div>
+<div class="e" data-s="7" data-l="v"><div class="w"><b>variation in</b></div><div class="t">…dagi oʻzgaruvchanlik</div></div>
+<div class="e" data-s="7" data-l="w"><div class="w"><b>whether or not</b></div><div class="t">…yoki yoʻqligi</div></div>
+<div class="e" data-s="7" data-l="t"><div class="w"><b>this is not the case</b></div><div class="t">bunday emas</div></div>
+<div class="e" data-s="7" data-l="n"><div class="w"><b>not necessarily</b></div><div class="t">shart emas</div></div>
+<div class="e" data-s="7" data-l="w"><div class="w"><b>with the exception of</b></div><div class="t">…dan tashqari</div></div>
+<div class="e" data-s="7" data-l="w"><div class="w"><b>while at the same time</b></div><div class="t">shu bilan birga</div></div>
+<div class="e" data-s="7" data-l="i"><div class="w"><b>in spite of the fact that</b></div><div class="t">…ga qaramay</div></div>
+<div class="e" data-s="7" data-l="i"><div class="w"><b>is not the same (thing) as</b></div><div class="t">…bilan bir xil emas</div></div>
+<div class="e" data-s="7" data-l="t"><div class="w"><b>the other end of the spectrum</b></div><div class="t">spektrning narigi chekkasi</div></div>
+</div></section>
+<section class="level" id="group-8" data-s="8"><header class="lh"><div class="gh"><h2>8. Taqqoslash</h2><span class="en">Comparing</span></div><span class="cnt">9 ta</span></header><div class="cols">
+<div class="e" data-s="8" data-l="c"><div class="w"><b>compared with/to</b></div><div class="t">…bilan solishtirganda</div></div>
+<div class="e" data-s="8" data-l="r"><div class="w"><b>relative to</b></div><div class="t">…ga nisbatan</div></div>
+<div class="e" data-s="8" data-l="i"><div class="w"><b>in the same way (as/that)</b></div><div class="t">xuddi shunday (…kabi)</div></div>
+<div class="e" data-s="8" data-l="i"><div class="w"><b>in much the same way (as)</b></div><div class="t">deyarli xuddi shunday (…kabi)</div></div>
+<div class="e" data-s="8" data-l="s"><div class="w"><b>similar to (that of)</b></div><div class="t">…ga oʻxshash</div></div>
+<div class="e" data-s="8" data-l="c"><div class="w"><b>consistent with</b></div><div class="t">…ga mos</div></div>
+<div class="e" data-s="8" data-l="t"><div class="w"><b>the corresponding</b></div><div class="t">mos keladigan</div></div>
+<div class="e" data-s="8" data-l="c"><div class="w"><b>corresponding to</b></div><div class="t">…ga mos keladigan</div></div>
+<div class="e" data-s="8" data-l="t"><div class="w"><b>the advantages and disadvantages of</b></div><div class="t">…ning afzalliklari va kamchiliklari</div></div>
+</div></section>
+<section class="level" id="group-9" data-s="9"><header class="lh"><div class="gh"><h2>9. Qoʻshish</h2><span class="en">Adding</span></div><span class="cnt">6 ta</span></header><div class="cols">
+<div class="e" data-s="9" data-l="a"><div class="w"><b>as well as</b></div><div class="t">…bilan birga, shuningdek</div></div>
+<div class="e" data-s="9" data-l="a"><div class="w"><b>as well</b></div><div class="t">ham</div></div>
+<div class="e" data-s="9" data-l="i"><div class="w"><b>in addition</b></div><div class="t">bundan tashqari</div></div>
+<div class="e" data-s="9" data-l="n"><div class="w"><b>(not only) but also</b></div><div class="t">(nafaqat) balki …ham</div></div>
+<div class="e" data-s="9" data-l="a"><div class="w"><b>and so on</b></div><div class="t">va hokazo</div></div>
+<div class="e" data-s="9" data-l="a"><div class="w"><b>a combination of</b></div><div class="t">…ning birikmasi</div></div>
+</div></section>
+<section class="level" id="group-10" data-s="10"><header class="lh"><div class="gh"><h2>10. Miqdor/daraja va koʻpayish/kamayishni bildirish</h2><span class="en">Expressing quantity/degree and increase/decrease</span></div><span class="cnt">42 ta</span></header><div class="cols">
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the/a number of</b></div><div class="t">…ning soni, bir qancha</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>there are a number of</b></div><div class="t">bir qancha …bor</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the amount of</b></div><div class="t">…miqdori</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the level of</b></div><div class="t">…darajasi</div></div>
+<div class="e" data-s="10" data-l="a"><div class="w"><b>a high level of</b></div><div class="t">yuqori darajadagi</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the rate of</b></div><div class="t">…koʻrsatkichi</div></div>
+<div class="e" data-s="10" data-l="i"><div class="w"><b>(in) a (wide) variety of</b></div><div class="t">(keng) turli …</div></div>
+<div class="e" data-s="10" data-l="i"><div class="w"><b>(in) a/the (wide) range of</b></div><div class="t">keng doiradagi</div></div>
+<div class="e" data-s="10" data-l="i"><div class="w"><b>in the range of</b></div><div class="t">…oraligʻida</div></div>
+<div class="e" data-s="10" data-l="a"><div class="w"><b>a large number of</b></div><div class="t">koʻp sonli</div></div>
+<div class="e" data-s="10" data-l="a"><div class="w"><b>a small number of</b></div><div class="t">oz sonli</div></div>
+<div class="e" data-s="10" data-l="a"><div class="w"><b>an/the increase in</b></div><div class="t">…ning oshishi</div></div>
+<div class="e" data-s="10" data-l="i"><div class="w"><b>increase in the number of</b></div><div class="t">…sonining oshishi</div></div>
+<div class="e" data-s="10" data-l="a"><div class="w"><b>a/the reduction in</b></div><div class="t">…ning kamayishi</div></div>
+<div class="e" data-s="10" data-l="r"><div class="w"><b>reduction in the number of</b></div><div class="t">…sonining kamayishi</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the degree of</b></div><div class="t">…darajasi</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the degree to which</b></div><div class="t">qay darajada</div></div>
+<div class="e" data-s="10" data-l="a"><div class="w"><b>a high degree of</b></div><div class="t">yuqori darajadagi</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the extent of</b></div><div class="t">…ning koʻlami</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the extent to which</b></div><div class="t">qay darajada</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>to the extent that</b></div><div class="t">…darajada</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the size of</b></div><div class="t">…ning hajmi</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the growth of</b></div><div class="t">…ning oʻsishi</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the rise of</b></div><div class="t">…ning koʻtarilishi</div></div>
+<div class="e" data-s="10" data-l="h"><div class="w"><b>high levels of</b></div><div class="t">yuqori darajadagi</div></div>
+<div class="e" data-s="10" data-l="a"><div class="w"><b>a series of</b></div><div class="t">bir qator</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the most common</b></div><div class="t">eng keng tarqalgan</div></div>
+<div class="e" data-s="10" data-l="i"><div class="w"><b>is equal to</b></div><div class="t">…ga teng</div></div>
+<div class="e" data-s="10" data-l="a"><div class="w"><b>a measure of</b></div><div class="t">…ning oʻlchovi</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the percentage of</b></div><div class="t">…ning foizi</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the/a proportion of</b></div><div class="t">…ning ulushi</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the ratio of</b></div><div class="t">…nisbati</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the total number of</b></div><div class="t">…ning umumiy soni</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the frequency of</b></div><div class="t">…ning chastotasi</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>the prevalence of</b></div><div class="t">…ning keng tarqalganligi</div></div>
+<div class="e" data-s="10" data-l="o"><div class="w"><b>one or more of</b></div><div class="t">…dan bir yoki bir nechtasi</div></div>
+<div class="e" data-s="10" data-l="b"><div class="w"><b>by a factor of</b></div><div class="t">…barobar</div></div>
+<div class="e" data-s="10" data-l="i"><div class="w"><b>is a measure of</b></div><div class="t">…ning oʻlchovidir</div></div>
+<div class="e" data-s="10" data-l="i"><div class="w"><b>in part</b></div><div class="t">qisman</div></div>
+<div class="e" data-s="10" data-l="o"><div class="w"><b>of the total</b></div><div class="t">umumiy sondan</div></div>
+<div class="e" data-s="10" data-l="t"><div class="w"><b>to a greater or lesser extent</b></div><div class="t">koʻproq yoki kamroq darajada</div></div>
+<div class="e" data-s="10" data-l="m"><div class="w"><b>more/greater/higher/less/lower than</b></div><div class="t">…dan koʻproq/katta/yuqori/kam/past</div></div>
+</div></section>
+<section class="level" id="group-11" data-s="11"><header class="lh"><div class="gh"><h2>11. Biror narsaning mavjudligi/yoʻqligini bildirish</h2><span class="en">Expressing the existence/non-existence of something</span></div><span class="cnt">7 ta</span></header><div class="cols">
+<div class="e" data-s="11" data-l="i"><div class="w"><b>in the presence of</b></div><div class="t">…mavjudligida</div></div>
+<div class="e" data-s="11" data-l="t"><div class="w"><b>the existence of</b></div><div class="t">…ning mavjudligi</div></div>
+<div class="e" data-s="11" data-l="e"><div class="w"><b>(even) in the absence of (any)</b></div><div class="t">(hatto) (hech qanday) …yoʻqligida</div></div>
+<div class="e" data-s="11" data-l="t"><div class="w"><b>the/a lack of</b></div><div class="t">…ning yetishmasligi</div></div>
+<div class="e" data-s="11" data-l="t"><div class="w"><b>the presence or absence of</b></div><div class="t">…ning mavjudligi yoki yoʻqligi</div></div>
+<div class="e" data-s="11" data-l="t"><div class="w"><b>the majority of</b></div><div class="t">…ning koʻpchiligi</div></div>
+<div class="e" data-s="11" data-l="t"><div class="w"><b>the vast majority of</b></div><div class="t">…ning aksariyat qismi</div></div>
+</div></section>
+<section class="level" id="group-12" data-s="12"><header class="lh"><div class="gh"><h2>12. Matnga va boshqa matnlarga murojaat qilish</h2><span class="en">Referring to the text and to other texts</span></div><span class="cnt">15 ta</span></header><div class="cols">
+<div class="e" data-s="12" data-l="i"><div class="w"><b>in the course of</b></div><div class="t">…jarayonida</div></div>
+<div class="e" data-s="12" data-l="i"><div class="w"><b>in this study</b></div><div class="t">ushbu tadqiqotda</div></div>
+<div class="e" data-s="12" data-l="o"><div class="w"><b>of this study</b></div><div class="t">ushbu tadqiqotning</div></div>
+<div class="e" data-s="12" data-l="i"><div class="w"><b>in the study</b></div><div class="t">tadqiqotda</div></div>
+<div class="e" data-s="12" data-l="i"><div class="w"><b>in this chapter</b></div><div class="t">ushbu bobda</div></div>
+<div class="e" data-s="12" data-l="o"><div class="w"><b>of this chapter</b></div><div class="t">ushbu bobning</div></div>
+<div class="e" data-s="12" data-l="i"><div class="w"><b>in the previous/next section</b></div><div class="t">oldingi/keyingi boʻlimda</div></div>
+<div class="e" data-s="12" data-l="t"><div class="w"><b>the following</b></div><div class="t">quyidagi</div></div>
+<div class="e" data-s="12" data-l="a"><div class="w"><b>as follows</b></div><div class="t">quyidagicha</div></div>
+<div class="e" data-s="12" data-l="t"><div class="w"><b>the above</b></div><div class="t">yuqoridagi</div></div>
+<div class="e" data-s="12" data-l="t"><div class="w"><b>the former/latter</b></div><div class="t">avvalgisi/keyingisi</div></div>
+<div class="e" data-s="12" data-l="t"><div class="w"><b>the work of</b></div><div class="t">…ning ishi, asari</div></div>
+<div class="e" data-s="12" data-l="i"><div class="w"><b>in the literature</b></div><div class="t">adabiyotda</div></div>
+<div class="e" data-s="12" data-l="e"><div class="w"><b>et al</b></div><div class="t">va boshqalar</div></div>
+<div class="e" data-s="12" data-l="a"><div class="w"><b>at the beginning of</b></div><div class="t">…ning boshida</div></div>
+</div></section>
+<section class="level" id="group-13" data-s="13"><header class="lh"><div class="gh"><h2>13. Vaqtga murojaat qilish</h2><span class="en">Referring to time</span></div><span class="cnt">8 ta</span></header><div class="cols">
+<div class="e" data-s="13" data-l="i"><div class="w"><b>in the future</b></div><div class="t">kelajakda</div></div>
+<div class="e" data-s="13" data-l="i"><div class="w"><b>in recent years</b></div><div class="t">soʻnggi yillarda</div></div>
+<div class="e" data-s="13" data-l="i"><div class="w"><b>in the past</b></div><div class="t">oʻtmishda</div></div>
+<div class="e" data-s="13" data-l="p"><div class="w"><b>prior to</b></div><div class="t">…dan oldin</div></div>
+<div class="e" data-s="13" data-l="o"><div class="w"><b>(over) a period of time</b></div><div class="t">muayyan davr (davomida)</div></div>
+<div class="e" data-s="13" data-l="o"><div class="w"><b>over time</b></div><div class="t">vaqt oʻtishi bilan</div></div>
+<div class="e" data-s="13" data-l="a"><div class="w"><b>at the same time</b></div><div class="t">shu bilan birga, bir vaqtning oʻzida</div></div>
+<div class="e" data-s="13" data-l="i"><div class="w"><b>in turn</b></div><div class="t">oʻz navbatida</div></div>
+</div></section>
+<section class="level" id="group-14" data-s="14"><header class="lh"><div class="gh"><h2>14. «(the) (noun) of» shaklidagi iboralar</h2><span class="en">Phrases with (the) (noun) of</span></div><span class="cnt">32 ta</span></header><div class="cols">
+<div class="e" data-s="14" data-l="b"><div class="w"><b>(by/with) the use of</b></div><div class="t">…dan foydalanish (orqali)</div></div>
+<div class="e" data-s="14" data-l="i"><div class="w"><b>(in) the development of</b></div><div class="t">…ning rivojlanishi (da)</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the role of</b></div><div class="t">…ning roli</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the nature of</b></div><div class="t">…ning tabiati</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the basis of</b></div><div class="t">…ning asosi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the form of</b></div><div class="t">…ning shakli</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the value(s) of</b></div><div class="t">…ning qiymati, qadriyatlari</div></div>
+<div class="e" data-s="14" data-l="i"><div class="w"><b>in the process of</b></div><div class="t">…jarayonida</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the risk of</b></div><div class="t">…ning xavfi</div></div>
+<div class="e" data-s="14" data-l="a"><div class="w"><b>(as/is) a function of</b></div><div class="t">…ning funksiyasi (sifatida)</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the quality of</b></div><div class="t">…ning sifati</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the study of</b></div><div class="t">…ni oʻrganish</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the application of</b></div><div class="t">…ning qoʻllanishi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the formation of</b></div><div class="t">…ning shakllanishi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the ability to/of</b></div><div class="t">…qobiliyati</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the evolution of</b></div><div class="t">…ning evolyutsiyasi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the creation of</b></div><div class="t">…ning yaratilishi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the distribution of</b></div><div class="t">…ning taqsimlanishi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the emergence of</b></div><div class="t">…ning paydo boʻlishi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the meaning of</b></div><div class="t">…ning maʼnosi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the principle of</b></div><div class="t">…ning tamoyili</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the introduction of</b></div><div class="t">…ning joriy etilishi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the analysis of</b></div><div class="t">…ning tahlili</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the effectiveness of</b></div><div class="t">…ning samaradorligi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the performance of</b></div><div class="t">…ning ishlashi, natijadorligi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the implementation of</b></div><div class="t">…ning amalga oshirilishi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the availability of</b></div><div class="t">…ning mavjudligi</div></div>
+<div class="e" data-s="14" data-l="t"><div class="w"><b>the content of</b></div><div class="t">…ning mazmuni</div></div>
+<div class="e" data-s="14" data-l="a"><div class="w"><b>aspect(s) of</b></div><div class="t">…ning jihat(lar)i</div></div>
+<div class="e" data-s="14" data-l="c"><div class="w"><b>characteristics of</b></div><div class="t">…ning xususiyatlari</div></div>
+<div class="e" data-s="14" data-l="f"><div class="w"><b>feature(s) of</b></div><div class="t">…ning xususiyat(lar)i</div></div>
+<div class="e" data-s="14" data-l="e"><div class="w"><b>elements of</b></div><div class="t">…ning elementlari</div></div>
+</div></section>
+<section class="level" id="group-15" data-s="15"><header class="lh"><div class="gh"><h2>15. Turli iboralar</h2><span class="en">Miscellaneous</span></div><span class="cnt">3 ta</span></header><div class="cols">
+<div class="e" data-s="15" data-l="h"><div class="w"><b>his or her</b></div><div class="t">uning (erkak yoki ayol)</div></div>
+<div class="e" data-s="15" data-l="h"><div class="w"><b>he or she</b></div><div class="t">u (erkak yoki ayol)</div></div>
+<div class="e" data-s="15" data-l="m"><div class="w"><b>men and women</b></div><div class="t">erkaklar va ayollar</div></div>
+</div></section>
+<div class="empty" id="empty">Hech narsa topilmadi.</div>
+<footer>
+<img class="awa-foot" src="data:image/webp;base64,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" width="200" height="107" alt="AWA — Alisher’s Word Academy logotipi" loading="lazy"><p class="who">© Rahimov Alisher · AWA (Alisher’s Word Academy) · Oʻzbekcha tarjima</p>
+<p>The Oxford Phrasal Academic Lexicon™ — Oxford University Press belgisi. Inglizcha roʻyxat © Oxford University Press.</p>
+<details open><summary>Manba haqida (original)</summary>
+<p>OPAL has been created with reference to the following corpora: the Oxford Corpus of Academic English (OCAE), the fiction subcorpus of the Oxford English Corpus (OEC), the spoken element of the British National Corpus (BNC) and a subset of the British Academic Spoken English (BASE) corpus, developed within the University of Warwick and for which relevant permissions have been obtained. BASE was developed at the Universities of Warwick and Reading under the directorship of Hilary Nesi and Paul Thompson. Corpus development of BASE was assisted by funding from BALEAP, EURALEX, the British Academy and the Arts and Humanities Research Council.</p></details>
+</footer>
+</main>
+<script>
+(function(){
+var norm=function(s){return s.toLowerCase().replace(/[ʻʼ'’`‘]/g,"'")};
+var E=[].slice.call(document.querySelectorAll('.e')),S=[].slice.call(document.querySelectorAll('.level'));
+var onlyMk=false;
+E.forEach(function(e){e._s=norm(e.textContent);e._sub=e.dataset.s;e._l=e.dataset.l});
+var st={q:'',sub:'',l:''},q=document.getElementById('q');
+function run(){
+ var v=norm(q.value.trim()),n=0;
+ var cs={};S.forEach(function(s){cs[s.dataset.s]=0});
+ E.forEach(function(e){
+  var ok=(!v||e._s.indexOf(v)>-1)&&(!onlyMk||e.classList.contains('mk'))&&(!st.sub||e._sub===st.sub)&&(!st.l||e._l===st.l);
+  e.style.display=ok?'':'none';if(ok){n++;cs[e._sub]++}});
+ S.forEach(function(s){var c=cs[s.dataset.s];s.style.display=c?'':'none';s.querySelector('.cnt').textContent=c+' ta'});
+ document.getElementById('shown').textContent=n;document.getElementById('shown2').textContent=n;
+ document.getElementById('empty').style.display=n?'none':'block';
+}
+q.addEventListener('input',run);
+run();
+/* belgilash (✓) va yashirish */
+var LS='opal_opal_written_phrases_belgilar_v1',saved={},mkc=document.getElementById('mkc');
+try{JSON.parse(localStorage.getItem(LS)||'[]').forEach(function(k){saved[k]=1})}catch(x){}
+function persist(){try{localStorage.setItem(LS,JSON.stringify(Object.keys(saved)))}catch(x){}}
+function cnt(){mkc.textContent=document.querySelectorAll('.e.mk').length}
+E.forEach(function(e){
+ var lv=e.closest('.level').id;
+ e._k=lv+'|'+e.querySelector('.w').textContent.trim()+'|'+e.querySelector('.t').textContent.trim();
+ var b=document.createElement('button');b.type='button';b.className='k';
+ b.title='Esdan chiqdi — belgilash';b.setAttribute('aria-label','Esdan chiqdi deb belgilash');
+ var on=!!saved[e._k];b.setAttribute('aria-pressed',on);if(on)e.classList.add('mk');
+ e.appendChild(b);
+});
+cnt();
+var mode='',bEn=document.getElementById('hEn'),bTr=document.getElementById('hTr'),bMk=document.getElementById('onlyMk');
+function setMode(m){
+ mode=m;
+ document.body.classList.toggle('hide-en',m==='en');
+ document.body.classList.toggle('hide-tr',m==='tr');
+ [].forEach.call(document.querySelectorAll('.e.pk'),function(e){e.classList.remove('pk')});
+ bEn.classList.toggle('on',m==='en');bEn.setAttribute('aria-pressed',m==='en');
+ bTr.classList.toggle('on',m==='tr');bTr.setAttribute('aria-pressed',m==='tr');
+ bEn.textContent=m==='en'?'Inglizchani koʻrsatish':'Inglizchani yashirish';
+ bTr.textContent=m==='tr'?'Tarjimani koʻrsatish':'Tarjimani yashirish';
+}
+bEn.addEventListener('click',function(){setMode(mode==='en'?'':'en')});
+bTr.addEventListener('click',function(){setMode(mode==='tr'?'':'tr')});
+bMk.addEventListener('click',function(){onlyMk=!onlyMk;bMk.classList.toggle('on',onlyMk);bMk.setAttribute('aria-pressed',onlyMk);run()});
+document.getElementById('clrMk').addEventListener('click',function(){
+ if(!confirm('Barcha belgilar oʻchirilsinmi?'))return;
+ saved={};persist();
+ E.forEach(function(e){e.classList.remove('mk');e.querySelector('.k').setAttribute('aria-pressed','false')});
+ cnt();run();
+});
+document.querySelector('main').addEventListener('click',function(ev){
+ var b=ev.target.closest('.k');
+ if(b){
+  var e=b.parentNode,on=!e.classList.contains('mk');
+  e.classList.toggle('mk',on);b.setAttribute('aria-pressed',on);
+  if(on)saved[e._k]=1;else delete saved[e._k];
+  persist();cnt();return;
+ }
+ var r=ev.target.closest('.e');
+ if(r&&mode)r.classList.toggle('pk');
+});
+})();
+</script>
+<button class="barx" id="barToggle" type="button" aria-controls="barPanel" aria-expanded="true" title="Qidiruv panelini yashirish" aria-label="Qidiruv panelini yashirish"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
+<script>
+(function(){
+var root=document.documentElement,bar=document.querySelector('.bar'),btn=document.getElementById('barToggle'),KEY='awa_bar_off',T=480,busy=false;
+if(!bar||!btn)return;
+bar.id='barPanel';
+function sync(){var off=root.classList.contains('bar-off'),t=off?'Qidiruv panelini koʻrsatish':'Qidiruv panelini yashirish';btn.setAttribute('aria-expanded',off?'false':'true');btn.title=t;btn.setAttribute('aria-label',t)}
+sync();
+function natural(){var p=bar.style.height;bar.style.height='auto';var h=bar.offsetHeight;bar.style.height=p;return h}
+btn.addEventListener('click',function(){
+ if(busy)return;busy=true;
+ var off=!root.classList.contains('bar-off'),y0=window.scrollY,h0=bar.offsetHeight,h1;
+ root.classList.add('bar-anim');root.style.scrollBehavior='auto';
+ if(off){
+  bar.style.height=h0+'px';void bar.offsetHeight;
+  root.classList.add('bar-off');bar.style.height='0px';
+ }else{
+  bar.style.height='0px';root.classList.remove('bar-off');
+  h1=natural();void bar.offsetHeight;bar.style.height=h1+'px';
+ }
+ sync();
+ try{localStorage.setItem(KEY,off?'1':'0')}catch(x){}
+ var t0=performance.now();
+ (function step(){
+  window.scrollTo(0,Math.max(0,y0+(bar.offsetHeight-h0)));
+  if(performance.now()-t0<T){requestAnimationFrame(step);return}
+  bar.style.height='';
+  window.scrollTo(0,Math.max(0,y0+(bar.offsetHeight-h0)));
+  root.classList.remove('bar-anim');root.style.scrollBehavior='';busy=false;
+ })();
+});
+})();
+</script>
+</body>
+</html>
